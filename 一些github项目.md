@@ -9,3 +9,4 @@ Spark、Hadoop、Flink、Storm、Kafka demo各一份
 # [第二届全国大数据比赛-个性化新闻推荐](https://github.com/yanshengli/second_bigdata)
 使用python实现，代码量不大
 # [大数据相关技术的学习示例](https://github.com/micmiu/bigdata-tutorial)
+hadoop、hive、elasticsearch、Hbase示例
