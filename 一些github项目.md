@@ -6,3 +6,6 @@ TsinghuaX: 60240202X 大数据平台核心技术, 阿里云和清华大学在学
 包含9个实践小项目
 # [Spark、Hadoop、Flink、Storm、Kafka编程实例学习](https://github.com/appleappleapple/BigDataLearning)
 Spark、Hadoop、Flink、Storm、Kafka demo各一份
+# [第二届全国大数据比赛-个性化新闻推荐](https://github.com/yanshengli/second_bigdata)
+使用python实现，代码量不大
+# [大数据相关技术的学习示例](https://github.com/micmiu/bigdata-tutorial)
